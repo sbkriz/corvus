@@ -9,7 +9,6 @@
     ":pinDevDependencies",
     "helpers:pinGitHubActionDigests"
   ],
-  "enabledManagers": [],
   "reviewers": ["yacosta738"],
   "timezone": "America/Havana",
   "schedule": [

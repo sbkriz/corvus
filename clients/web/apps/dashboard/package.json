@@ -1,51 +1,51 @@
 {
-  "name": "@corvus/dashboard",
-  "version": "0.4.0",
-  "private": true,
-  "description": "Corvus Dashboard - secure gateway administration UI",
-  "type": "module",
-  "engines": {
-    "node": ">=22.0.0"
-  },
-  "scripts": {
-    "dev": "portless run --name dashboard vite",
-    "build": "vue-tsc -b --noEmit && vite build",
-    "preview": "portless run --name dashboard vite preview",
-    "format": "biome format --write src package.json components.json tsconfig*.json vite.config.ts index.html",
-    "check": "biome check src package.json components.json tsconfig*.json vite.config.ts index.html",
-    "test": "vitest --run --environment happy-dom --exclude e2e/**",
-    "test:coverage": "vitest --run --environment happy-dom --exclude e2e/** --coverage",
-    "test:e2e": "pnpm exec playwright test",
-    "test:e2e:install": "pnpm exec playwright install chromium"
-  },
-  "dependencies": {
-    "@corvus/locales": "workspace:*",
-    "@corvus/shared": "workspace:*",
-    "@corvus/ui": "workspace:*",
-    "@fontsource-variable/manrope": "5.2.8",
-    "@fontsource-variable/inter": "5.2.8",
-    "@fontsource/jetbrains-mono": "5.2.8",
-    "@fontsource/syne": "5.2.7",
-    "vue": "catalog:",
-    "vue-i18n": "catalog:"
-  },
-  "devDependencies": {
-    "@biomejs/biome": "catalog:",
-    "@playwright/test": "catalog:",
-    "@tailwindcss/postcss": "catalog:",
-    "@tsconfig/node22": "catalog:",
-    "@types/node": "catalog:",
-    "@vitejs/plugin-vue": "catalog:",
-    "@vitest/coverage-v8": "catalog:",
-    "@vue/test-utils": "catalog:",
-    "@vue/tsconfig": "catalog:",
-    "happy-dom": "catalog:",
-    "postcss": "catalog:",
-    "portless": "catalog:",
-    "tailwindcss": "catalog:",
-    "typescript": "catalog:",
-    "vite": "catalog:",
-    "vitest": "catalog:",
-    "vue-tsc": "catalog:"
-  }
+	"name": "@corvus/dashboard",
+	"version": "0.4.0",
+	"private": true,
+	"description": "Corvus Dashboard - secure gateway administration UI",
+	"type": "module",
+	"engines": {
+		"node": ">=22.0.0"
+	},
+	"scripts": {
+		"dev": "portless run --name dashboard vite",
+		"build": "vue-tsc -b --noEmit && vite build",
+		"preview": "portless run --name dashboard vite preview",
+		"format": "biome format --write src package.json components.json tsconfig*.json vite.config.ts index.html",
+		"check": "biome check src package.json components.json tsconfig*.json vite.config.ts index.html",
+		"test": "vitest --run --environment happy-dom --exclude e2e/**",
+		"test:coverage": "vitest --run --environment happy-dom --exclude e2e/** --coverage",
+		"test:e2e": "pnpm exec playwright test",
+		"test:e2e:install": "pnpm exec playwright install chromium"
+	},
+	"dependencies": {
+		"@corvus/locales": "workspace:*",
+		"@corvus/shared": "workspace:*",
+		"@corvus/ui": "workspace:*",
+		"@fontsource-variable/manrope": "catalog:",
+		"@fontsource-variable/inter": "catalog:",
+		"@fontsource/jetbrains-mono": "catalog:",
+		"@fontsource/syne": "catalog:",
+		"vue": "catalog:",
+		"vue-i18n": "catalog:"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "catalog:",
+		"@playwright/test": "catalog:",
+		"@tailwindcss/postcss": "catalog:",
+		"@tsconfig/node22": "catalog:",
+		"@types/node": "catalog:",
+		"@vitejs/plugin-vue": "catalog:",
+		"@vitest/coverage-v8": "catalog:",
+		"@vue/test-utils": "catalog:",
+		"@vue/tsconfig": "catalog:",
+		"happy-dom": "catalog:",
+		"postcss": "catalog:",
+		"portless": "catalog:",
+		"tailwindcss": "catalog:",
+		"typescript": "catalog:",
+		"vite": "catalog:",
+		"vitest": "catalog:",
+		"vue-tsc": "catalog:"
+	}
 }

@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: clients/web/apps/docs
+        working-directory: clients/web
     steps:
       - name: Checkout repository
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
@@ -41,13 +41,13 @@ jobs:
         with:
           node-version: 24
           cache: "pnpm"
-          cache-dependency-path: clients/web/apps/docs/pnpm-lock.yaml
+          cache-dependency-path: clients/web/pnpm-lock.yaml
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Build site
-        run: pnpm run build
+      - name: Build docs site
+        run: pnpm --filter @corvus/docs run build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4

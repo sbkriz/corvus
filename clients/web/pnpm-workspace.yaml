@@ -4,6 +4,12 @@ packages:
 
 catalog:
   '@astrojs/check': 0.9.8
+  '@fontsource-variable/inter': 5.2.8
+  '@fontsource-variable/manrope': 5.2.8
+  '@fontsource/inter': 5.2.8
+  '@fontsource/jetbrains-mono': 5.2.8
+  '@fontsource/syne': 5.2.7
+  clsx: 2.1.1
   '@astrojs/starlight': 0.38.2
   '@biomejs/biome': 2.4.7
   '@playwright/test': 1.58.2
@@ -23,7 +29,7 @@ catalog:
   tailwind-merge: 3.5.0
   tailwindcss: 4.2.1
   typescript: 5.9.3
-  vite: 6.4.1
+  vite: 7.3.1
   vitest: 4.0.18
   vue: 3.5.30
   vue-i18n: 11.3.0

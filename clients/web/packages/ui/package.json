@@ -1,18 +1,25 @@
 {
-  "name": "@corvus/ui",
-  "version": "0.4.0",
-  "private": true,
-  "type": "module",
-  "main": "src/index.ts",
-  "exports": {
-    ".": "./src/index.ts"
-  },
-  "dependencies": {},
-  "peerDependencies": {
-    "vue": "catalog:"
-  },
-  "devDependencies": {
-    "@vue/tsconfig": "catalog:",
-    "vue": "catalog:"
-  }
+	"name": "@corvus/ui",
+	"version": "0.4.0",
+	"private": true,
+	"type": "module",
+	"main": "src/index.ts",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"test": "vitest run"
+	},
+	"dependencies": {},
+	"peerDependencies": {
+		"vue": "catalog:"
+	},
+	"devDependencies": {
+		"@vitejs/plugin-vue": "catalog:",
+		"@vue/test-utils": "catalog:",
+		"@vue/tsconfig": "catalog:",
+		"happy-dom": "catalog:",
+		"vitest": "catalog:",
+		"vue": "catalog:"
+	}
 }

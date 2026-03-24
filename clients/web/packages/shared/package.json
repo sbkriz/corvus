@@ -1,28 +1,31 @@
 {
-  "name": "@corvus/shared",
-  "version": "0.4.0",
-  "private": true,
-  "description": "Shared components and utilities for Corvus web apps",
-  "type": "module",
-  "main": "./index.ts",
-  "types": "./index.ts",
-  "exports": {
-    ".": {
-      "types": "./index.ts",
-      "import": "./index.ts"
-    },
-    "./env": {
-      "import": "./env.mjs"
-    },
-    "./tokens.css": "./tokens.css"
-  },
-  "scripts": {
-    "build": "echo 'Shared package build not yet implemented'",
-    "dev": "echo 'Shared package dev mode not yet implemented'",
-    "format": "echo 'No files to format'",
-    "check": "echo 'No files to check'",
-    "clean": "rm -rf dist"
-  },
-  "dependencies": {},
-  "devDependencies": {}
+	"name": "@corvus/shared",
+	"version": "0.4.0",
+	"private": true,
+	"description": "Shared components and utilities for Corvus web apps",
+	"type": "module",
+	"main": "./index.ts",
+	"types": "./index.ts",
+	"exports": {
+		".": {
+			"types": "./index.ts",
+			"import": "./index.ts"
+		},
+		"./env": {
+			"import": "./env.mjs"
+		},
+		"./tokens.css": "./tokens.css"
+	},
+	"scripts": {
+		"build": "echo 'Shared package build not yet implemented'",
+		"dev": "echo 'Shared package dev mode not yet implemented'",
+		"format": "echo 'No files to format'",
+		"check": "echo 'No files to check'",
+		"clean": "rm -rf dist",
+		"test": "vitest run"
+	},
+	"dependencies": {},
+	"devDependencies": {
+		"vitest": "catalog:"
+	}
 }
